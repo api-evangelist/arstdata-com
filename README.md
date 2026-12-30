@@ -66,7 +66,7 @@
 
 ARST Data provides residual value and used‑car valuation services across 13 European countries plus Luxembourg. It offers on‑demand credit‑based valuations with price ranges (P10, P50, P90) and multi‑year projections, targeting automotive manufacturers, leasing companies, insurers and other stakeholders. The platform supplies reports, data products and APIs for integration, with a pay‑per‑valuation model and free trial credits.
 
-**Areas:** Company · Automotive · Valuation · Data · API
+**Areas:** Company · Automotive · Valuation · Data
 
 ## ARST Data on APIs.io
 
@@ -89,14 +89,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [ARST Data Agentic Access](https://apis.io/agentic-access/arstdata-com/arstdata-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (15)
 
 The data models the API reads and writes.
 
 - [BatchItemResult](https://apis.io/schemas/arstdata-com/arstdata-com-batch-item-result/)
 - [BuybackResponse](https://apis.io/schemas/arstdata-com/arstdata-com-buyback-response/)
+- [CatalogBrands](https://apis.io/schemas/arstdata-com/arstdata-com-catalog-brands/)
+- [CatalogModels](https://apis.io/schemas/arstdata-com/arstdata-com-catalog-models/)
+- [CatalogVersions](https://apis.io/schemas/arstdata-com/arstdata-com-catalog-versions/)
+- [CertificateVerification](https://apis.io/schemas/arstdata-com/arstdata-com-certificate-verification/)
+- [CountryStatus](https://apis.io/schemas/arstdata-com/arstdata-com-country-status/)
+- [HealthResponse](https://apis.io/schemas/arstdata-com/arstdata-com-health-response/)
 - [LeaseCheckRequest](https://apis.io/schemas/arstdata-com/arstdata-com-lease-check-request/)
 - [LeaseCheckResponse](https://apis.io/schemas/arstdata-com/arstdata-com-lease-check-response/)
+- [MarketIndex](https://apis.io/schemas/arstdata-com/arstdata-com-market-index/)
+- [PVPRHintResponse](https://apis.io/schemas/arstdata-com/arstdata-com-pvprhint-response/)
+- [Usage](https://apis.io/schemas/arstdata-com/arstdata-com-usage/)
 - [ValuationRequest](https://apis.io/schemas/arstdata-com/arstdata-com-valuation-request/)
 - [ValuationResponse](https://apis.io/schemas/arstdata-com/arstdata-com-valuation-response/)
 
@@ -112,12 +121,13 @@ Spectral rulesets for the provider's contracts.
 
 - [ARST Data API Rules](https://apis.io/rules/arstdata-com/arstdata-com-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [ARST Data Authentication](https://apis.io/security/arstdata-com/arstdata-com-authentication/)
 - [ARST Data Domain Security](https://apis.io/security/arstdata-com/arstdata-com-domain-security/)
+- [ARST Data Vulnerability Disclosure](https://apis.io/security/arstdata-com/arstdata-com-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -134,37 +144,38 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://www.arstdata.com/en/api)
 - [Pricing](https://www.arstdata.com/en/pricing)
 - [Changelog](https://www.arstdata.com/en/changelog)
+- [Security](https://www.arstdata.com/en/seguridad)
 - [Terms of service](https://www.arstdata.com/en/terminos)
 - [Privacy policy](https://www.arstdata.com/en/privacidad)
 
 ## API Evangelist rating
 
-**Kin Score 56.7** — strong · rubric 0.30.0 · scored 2026-12-20
+**Kin Score 56.4** — strong · rubric 0.46.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
-| Discoverability | 78.6 |
+| Discoverability | 58.9 |
 | Contract quality | 71.5 |
 | Contract governance | 79.1 |
 | Operational transparency | 31.0 |
-| Developer ergonomics | 28.6 |
+| Developer ergonomics | 34.2 |
 | Access clarity | 51.5 |
 
-**Agent readiness 39.2** — agent-native
+**Agent readiness 38.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | unknown |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -180,8 +191,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | full |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 32.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/arstdata-com/](https://apis.io/providers/arstdata-com/).
 
